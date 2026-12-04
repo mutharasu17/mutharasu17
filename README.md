@@ -1,11 +1,11 @@
 
 <!-- ================================================= -->
-<!--                 DEEP OCEAN HEADER                 -->
+<!--                  DEEP OCEAN HEADER                -->
 <!-- ================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071827,35:0B3954,70:087E8B,100:00A6A6&height=230&section=header&text=MUTHARASU%20S&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=19&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071827,35:0B3954,70:087E8B,100:00A6A6&height=230&section=header&text=MUTHARASU%20S&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -14,15 +14,15 @@
 <br/><br/>
 
 <a href="https://github.com/mutharasu17">
-<img src="https://komarev.com/ghpvc/?username=mutharasu17&style=for-the-badge&color=087E8B&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=mutharasu17&style=for-the-badge&color=087E8B&label=PROFILE+VIEWS" />
 </a>
 
 <a href="https://github.com/mutharasu17?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0B3954?style=for-the-badge&labelColor=071827"/>
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0B3954?style=for-the-badge&labelColor=071827" />
 </a>
 
 <a href="mailto:mutharasu1720@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-ME-00A6A6?style=for-the-badge&labelColor=071827"/>
+<img src="https://img.shields.io/badge/CONTACT-ME-00A6A6?style=for-the-badge&labelColor=071827" />
 </a>
 
 <br/><br/>
@@ -32,7 +32,7 @@
 ---
 
 <!-- ================================================= -->
-<!--                      ABOUT                        -->
+<!--                       ABOUT                       -->
 <!-- ================================================= -->
 
 ## ◈ About Me
@@ -49,12 +49,12 @@ I work across AI engineering, modern application development, multimodal systems
 - Computer vision and robotics prototypes.
 - Intelligent workflows and automation systems.
 
-**Current focus:** Python · AI Engineering · Full-Stack Development · Applied AI
+**Current Focus:** Python · AI Engineering · Full-Stack Development · Applied AI
 
 ---
 
 <!-- ================================================= -->
-<!--                   TECH STACK                      -->
+<!--                    TECH STACK                     -->
 <!-- ================================================= -->
 
 ## ◈ Technology Stack
@@ -62,36 +62,38 @@ I work across AI engineering, modern application development, multimodal systems
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,swift&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,swift&theme=dark" />
 </p>
 
 ### Frontend & Mobile
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
 </p>
 
 ### Backend & APIs
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django&theme=dark" />
 </p>
 
-### Databases & Tools
+### Databases & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,docker,git,github,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,docker,git,github,linux&theme=dark" />
 </p>
 
-### AI & Computer Vision
+### AI & Generative AI
 
-`LLMs` `RAG` `Vector Search` `Gemini` `Ollama`
+`Generative AI` `LLMs` `RAG` `Vector Search` `Gemini` `Ollama` `AI Agents` `Prompt Engineering`
 
-`OpenCV` `YOLOv8` `MediaPipe` `ONNX Runtime`
+### Computer Vision
 
-### Robotics
+`OpenCV` `YOLOv8` `MediaPipe` `ONNX Runtime` `Object Detection` `Object Tracking`
 
-`ROS 2` `Navigation2` `Gazebo` `LiDAR` `SLAM`
+### Robotics & Automation
+
+`ROS 2` `Navigation2` `Gazebo` `LiDAR` `SLAM` `PID Control`
 
 ---
 
@@ -101,7 +103,7 @@ I work across AI engineering, modern application development, multimodal systems
 
 ## ◈ Featured Projects
 
-A selection of applications and engineering projects.
+A selection of software engineering, AI and robotics projects.
 
 ### 01 / MIRA
 
@@ -109,9 +111,9 @@ A selection of applications and engineering projects.
 
 A native macOS AI assistant combining voice interaction, persistent memory, system automation and cloud/local LLM workflows.
 
-`Swift` `SwiftUI` `Python` `SQLite` `Gemini` `Ollama`
+**Technologies:** `Swift` `SwiftUI` `Python` `SQLite` `Gemini` `Ollama`
 
-[Explore Repository →](YOUR_MIRA_REPOSITORY_URL)
+[Explore My GitHub Repositories](https://github.com/mutharasu17?tab=repositories)
 
 ---
 
@@ -121,9 +123,9 @@ A native macOS AI assistant combining voice interaction, persistent memory, syst
 
 An AI-powered educational platform using retrieval-augmented generation and guided learning workflows for curriculum-grounded tutoring.
 
-`Python` `FastAPI` `PostgreSQL` `pgvector` `Next.js` `TypeScript`
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `pgvector` `Next.js` `TypeScript`
 
-[Explore Repository →](YOUR_SMARTCLASS_REPOSITORY_URL)
+[Explore My GitHub Repositories](https://github.com/mutharasu17?tab=repositories)
 
 ---
 
@@ -133,9 +135,9 @@ An AI-powered educational platform using retrieval-augmented generation and guid
 
 A robotics prototype combining computer vision, LiDAR-based perception, ROS 2 navigation and real-time telemetry.
 
-`ROS 2` `YOLOv8` `OpenCV` `LiDAR` `FastAPI` `WebSockets`
+**Technologies:** `ROS 2` `YOLOv8` `OpenCV` `LiDAR` `FastAPI` `WebSockets`
 
-[Explore Repository →](YOUR_VISIONNAV_REPOSITORY_URL)
+[Explore My GitHub Repositories](https://github.com/mutharasu17?tab=repositories)
 
 ---
 
@@ -145,9 +147,9 @@ A robotics prototype combining computer vision, LiDAR-based perception, ROS 2 na
 
 A mobile application featuring real-time messaging, presence, authentication and backend API integration.
 
-`React Native` `Expo` `TypeScript` `Node.js` `Socket.IO` `Prisma`
+**Technologies:** `React Native` `Expo` `TypeScript` `Node.js` `Socket.IO` `Prisma`
 
-[Explore Repository →](YOUR_FLOXY_REPOSITORY_URL)
+[Explore My GitHub Repositories](https://github.com/mutharasu17?tab=repositories)
 
 ---
 
@@ -157,9 +159,9 @@ A mobile application featuring real-time messaging, presence, authentication and
 
 A computer vision application using facial tracking and obstruction monitoring with backend session APIs.
 
-`Python` `FastAPI` `MediaPipe` `OpenCV`
+**Technologies:** `Python` `FastAPI` `MediaPipe` `OpenCV`
 
-[Explore Repository →](YOUR_SMART_SESSION_REPOSITORY_URL)
+[Explore My GitHub Repositories](https://github.com/mutharasu17?tab=repositories)
 
 ---
 
@@ -171,13 +173,13 @@ A computer vision application using facial tracking and obstruction monitoring w
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&theme=transparent&bg_color=071827&title_color=00A6A6&icon_color=67E8F9&text_color=C7DCE5"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&theme=transparent&bg_color=071827&title_color=00A6A6&icon_color=67E8F9&text_color=C7DCE5" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&theme=transparent&bg_color=071827&title_color=00A6A6&text_color=C7DCE5"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&theme=transparent&bg_color=071827&title_color=00A6A6&text_color=C7DCE5" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=mutharasu17&theme=dark&hide_border=true&background=071827&ring=00A6A6&fire=67E8F9&currStreakLabel=67E8F9" width="80%"/>
+<img src="https://streak-stats.demolab.com?user=mutharasu17&theme=dark&hide_border=true&background=071827&ring=00A6A6&fire=67E8F9&currStreakLabel=67E8F9" width="80%" />
 
 </div>
 
@@ -191,18 +193,18 @@ A computer vision application using facial tracking and obstruction monitoring w
 
 <div align="center">
 
-<img
-src="https://raw.githubusercontent.com/mutharasu17/mutharasu17/output/github-contribution-grid-snake-dark.svg"
-alt="GitHub contribution snake animation"
-width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mutharasu17/mutharasu17/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mutharasu17/mutharasu17/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/mutharasu17/mutharasu17/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
 ---
 
 <!-- ================================================= -->
-<!--                     CONTACT                       -->
+<!--                      CONTACT                      -->
 <!-- ================================================= -->
 
 ## ◈ Connect With Me
@@ -210,15 +212,11 @@ width="100%"
 <div align="center">
 
 <a href="https://github.com/mutharasu17">
-<img src="https://img.shields.io/badge/GitHub-071827?style=for-the-badge&logo=github&logoColor=67E8F9"/>
-</a>
-
-<a href="YOUR_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/LinkedIn-071827?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/GitHub-071827?style=for-the-badge&logo=github&logoColor=67E8F9" />
 </a>
 
 <a href="mailto:mutharasu1720@gmail.com">
-<img src="https://img.shields.io/badge/Email-071827?style=for-the-badge&logo=gmail&logoColor=00A6A6"/>
+<img src="https://img.shields.io/badge/Email-071827?style=for-the-badge&logo=gmail&logoColor=00A6A6" />
 </a>
 
 <br/><br/>
@@ -227,6 +225,6 @@ width="100%"
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6A6,45:0B3954,100:071827&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A6A6,45:0B3954,100:071827&height=130&section=footer" width="100%" />
 
 </div>
