@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" role="img" aria-label="MUTHARASU S. — AI ENGINEER x FULL-STACK DEVELOPER — Engineering Intelligent Experiences.">
+  <defs>
+    <linearGradient id="appleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B0D"/>
+      <stop offset="55%" stop-color="#121418"/>
+      <stop offset="100%" stop-color="#181C22"/>
+    </linearGradient>
+
+    <radialGradient id="blueAmbient" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyanAmbient" cx="22%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#121418" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997FF"/>
+      <stop offset="60%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <pattern id="fineGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#30343B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect width="1200" height="360" rx="20" ry="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Surface -->
+    <rect width="1200" height="360" fill="url(#appleBg)"/>
+    <rect width="1200" height="360" fill="url(#fineGrid)"/>
+    <rect width="1200" height="360" fill="url(#blueAmbient)"/>
+    <rect width="1200" height="360" fill="url(#cyanAmbient)"/>
+
+    <!-- Abstract Apple-Inspired Precision Orbital & Neural Visual -->
+    <g transform="translate(955, 180)">
+      <!-- Subtle Concentric Rings -->
+      <circle cx="0" cy="0" r="126" fill="none" stroke="#30343B" stroke-width="1" stroke-opacity="0.6"/>
+      <circle cx="0" cy="0" r="96" fill="none" stroke="url(#ringGrad)" stroke-width="1.2" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="42s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="64" fill="none" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="3 6">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Minimal Neural Constellation -->
+      <g stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1">
+        <line x1="-88" y1="-52" x2="-24" y2="-22"/>
+        <line x1="-24" y1="-22" x2="48" y2="-66"/>
+        <line x1="-24" y1="-22" x2="0" y2="0"/>
+        <line x1="0" y1="0" x2="86" y2="-18"/>
+        <line x1="0" y1="0" x2="-58" y2="54"/>
+        <line x1="0" y1="0" x2="54" y2="62"/>
+        <line x1="-58" y1="54" x2="54" y2="62"/>
+        <line x1="54" y1="62" x2="86" y2="-18"/>
+      </g>
+
+      <!-- Nodes -->
+      <circle cx="-88" cy="-52" r="3.5" fill="#67E8F9" opacity="0.85"/>
+      <circle cx="-24" cy="-22" r="4" fill="#2997FF" opacity="0.9"/>
+      <circle cx="48" cy="-66" r="3.5" fill="#60A5FA" opacity="0.85"/>
+      <circle cx="86" cy="-18" r="4" fill="#67E8F9" opacity="0.85"/>
+      <circle cx="-58" cy="54" r="3.5" fill="#60A5FA" opacity="0.8"/>
+      <circle cx="54" cy="62" r="4" fill="#2997FF" opacity="0.9"/>
+
+      <!-- Central Core Pulse -->
+      <circle cx="0" cy="0" r="14" fill="#2997FF" opacity="0.16">
+        <animate attributeName="r" values="10;20;10" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.24;0.04;0.24" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="5.5" fill="#67E8F9"/>
+    </g>
+
+    <!-- Subtle Bottom Horizon Line -->
+    <line x1="76" y1="304" x2="1124" y2="304" stroke="#30343B" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- Minimal Eyebrow Pill -->
+    <g transform="translate(76, 68)">
+      <rect width="276" height="30" rx="15" fill="#181C22" stroke="#30343B" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#2997FF">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">PORTFOLIO · AI &amp; FULL-STACK</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="76" y="168" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="1.5">MUTHARASU S.</text>
+
+    <!-- Precision Blue Gradient Bar -->
+    <rect x="76" y="188" width="112" height="3.5" rx="1.75" fill="url(#accentBar)"/>
+
+    <!-- Subtitle -->
+    <text x="76" y="226" fill="#2997FF" font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="16.5" font-weight="600" letter-spacing="2.2">AI ENGINEER × FULL-STACK DEVELOPER</text>
+
+    <!-- Supporting Statement -->
+    <text x="76" y="262" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, sans-serif" font-size="16" font-weight="400">Engineering Intelligent Experiences.</text>
+
+    <!-- Subtle Outer Frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="19.5" ry="19.5" fill="none" stroke="#30343B" stroke-width="1.2"/>
+  </g>
+</svg>
