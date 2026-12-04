@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" height="150" role="img" aria-label="Neural Ocean Footer — Mutharasu S">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="50%" stop-color="#0B1929"/>
+      <stop offset="100%" stop-color="#10243A"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00C2B2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1200" height="150" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="150" fill="url(#fBg)"/>
+    <path d="M0,45 C260,12 490,78 760,36 C960,6 1090,54 1200,32 L1200,0 L0,0 Z" fill="#10243A" opacity="0.55">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,45 C260,12 490,78 760,36 C960,6 1090,54 1200,32 L1200,0 L0,0 Z;
+          M0,32 C250,62 500,14 770,48 C970,74 1100,18 1200,42 L1200,0 L0,0 Z;
+          M0,45 C260,12 490,78 760,36 C960,6 1090,54 1200,32 L1200,0 L0,0 Z
+        "/>
+    </path>
+    <path d="M0,48 C260,15 490,81 760,39 C960,9 1090,57 1200,35" fill="none" stroke="url(#fWave)" stroke-width="1.5">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,48 C260,15 490,81 760,39 C960,9 1090,57 1200,35;
+          M0,35 C250,65 500,17 770,51 C970,77 1100,21 1200,45;
+          M0,48 C260,15 490,81 760,39 C960,9 1090,57 1200,35
+        "/>
+    </path>
+
+    <text x="600" y="88" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.4">MUTHARASU S</text>
+    <text x="600" y="114" text-anchor="middle" fill="#A7B7C9" font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="12" letter-spacing="1.4">NEURAL OCEAN · ENGINEERING INTELLIGENT SOFTWARE</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="13.5" ry="13.5" fill="none" stroke="#142B42" stroke-width="1.5"/>
+  </g>
+</svg>
