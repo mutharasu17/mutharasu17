@@ -2,7 +2,7 @@
 <!-- ================================================= -->
 <!--                  DEEP OCEAN HEADER                -->
 <!-- ================================================= -->
-
+color=0:071827
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071827,35:0B3954,70:087E8B,100:00A6A6&height=230&section=header&text=MUTHARASU%20S&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=19&animation=fadeIn" width="100%" />
