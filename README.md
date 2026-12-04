@@ -6,7 +6,7 @@
 
 <img
   src="assets/ai-neural-hero.svg"
-  alt="MUTHARASU S. — AI ENGINEER / FULL-STACK DEVELOPER — ENGINEERING INTELLIGENT SYSTEMS. BUILDING REAL-WORLD SOFTWARE."
+  alt="MUTHARASU S — AI ENGINEER / FULL-STACK DEVELOPER — ENGINEERING INTELLIGENT SYSTEMS. BUILDING REAL-WORLD SOFTWARE."
   width="100%"
 />
 
@@ -174,7 +174,7 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
   />
   <img
     src="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=070B16&title_color=F8FAFC&icon_color=38BDF8&text_color=A5B4C8"
-    alt="Mutharasu S. GitHub Statistics"
+    alt="Mutharasu S GitHub Statistics"
     height="175"
   />
 </picture>
@@ -190,7 +190,7 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
   />
   <img
     src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=070B16&title_color=F8FAFC&text_color=A5B4C8"
-    alt="Mutharasu S. Most Used Languages"
+    alt="Mutharasu S Most Used Languages"
     height="175"
   />
 </picture>
@@ -208,7 +208,7 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
   />
   <img
     src="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=070B16&border=25334D&stroke=25334D&ring=38BDF8&fire=8B5CF6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=A5B4C8&dates=A5B4C8"
-    alt="Mutharasu S. GitHub Contribution Streak"
+    alt="Mutharasu S GitHub Contribution Streak"
     width="480"
   />
 </picture>
@@ -268,14 +268,14 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
 </a>
 &nbsp;
 <a href="mailto:mutharasu1720@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mutharasu1720%40gmail.com-111B30?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email Mutharasu S." />
+  <img src="https://img.shields.io/badge/Email-mutharasu1720%40gmail.com-111B30?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email Mutharasu S" />
 </a>
 
 <br/><br/>
 
 <img
   src="assets/ai-neural-footer.svg"
-  alt="BUILDING THE NEXT GENERATION OF INTELLIGENT SOFTWARE — MUTHARASU S."
+  alt="BUILDING THE NEXT GENERATION OF INTELLIGENT SOFTWARE — MUTHARASU S"
   width="100%"
 />
 
