@@ -5,16 +5,16 @@
 <div align="center">
 
 <img
-  src="assets/profile-hero.svg"
-  alt="MUTHARASU S. — AI ENGINEER | FULL-STACK DEVELOPER — Engineering Intelligent Systems. Building Real-World Software."
+  src="assets/ai-neural-hero.svg"
+  alt="MUTHARASU S. — AI ENGINEER / FULL-STACK DEVELOPER — ENGINEERING INTELLIGENT SYSTEMS. BUILDING REAL-WORLD SOFTWARE."
   width="100%"
 />
 
 <br/>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3400&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Multimodal+AI+Systems;Developing+Intelligent+AI+Agents;Engineering+Full-Stack+Applications;Exploring+Computer+Vision+and+Robotics;Turning+Research+Into+Real+Software"
-  alt="Building Multimodal AI Systems | Developing Intelligent AI Agents | Engineering Full-Stack Applications | Exploring Computer Vision and Robotics | Turning Research Into Real Software"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3400&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Multimodal+AI+Systems;Engineering+Intelligent+AI+Agents;Developing+Full-Stack+Applications;Exploring+Computer+Vision+and+Robotics;Turning+Ideas+Into+Intelligent+Software"
+  alt="Building Multimodal AI Systems | Engineering Intelligent AI Agents | Developing Full-Stack Applications | Exploring Computer Vision and Robotics | Turning Ideas Into Intelligent Software"
 />
 
 <br/><br/>
@@ -274,7 +274,7 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
 <br/><br/>
 
 <img
-  src="assets/profile-footer.svg"
+  src="assets/ai-neural-footer.svg"
   alt="BUILDING THE NEXT GENERATION OF INTELLIGENT SOFTWARE — MUTHARASU S."
   width="100%"
 />

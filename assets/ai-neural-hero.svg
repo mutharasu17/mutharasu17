@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380" role="img" aria-label="MUTHARASU S. — AI ENGINEER / FULL-STACK DEVELOPER — ENGINEERING INTELLIGENT SYSTEMS. BUILDING REAL-WORLD SOFTWARE.">
+  <defs>
+    <!-- Deep AI Core Background -->
+    <linearGradient id="coreBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="52%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <!-- Subtle Ambient Core Glows -->
+    <radialGradient id="coreGlowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0B1220" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Energy Connection Gradients -->
+    <linearGradient id="energyBlueViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#22D3EE;#8B5CF6;#38BDF8" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6">
+        <animate attributeName="stop-color" values="#8B5CF6;#38BDF8;#22D3EE;#8B5CF6" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Subtle Digital Grid -->
+    <pattern id="digitalGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+
+    <!-- Data Particle Paths -->
+    <path id="pulsePath1" d="M 730 120 L 845 155 L 930 190"/>
+    <path id="pulsePath2" d="M 1095 110 L 1010 150 L 930 190"/>
+    <path id="pulsePath3" d="M 760 275 L 855 235 L 930 190"/>
+
+    <clipPath id="heroFrame">
+      <rect width="1200" height="380" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroFrame)">
+    <!-- Base Layers -->
+    <rect width="1200" height="380" fill="url(#coreBg)"/>
+    <rect width="1200" height="380" fill="url(#digitalGrid)"/>
+
+    <!-- Ambient Core Halos -->
+    <circle cx="930" cy="190" r="240" fill="url(#coreGlowViolet)"/>
+    <circle cx="930" cy="190" r="180" fill="url(#coreGlowBlue)"/>
+
+    <!-- Fine Circuit-Board Traces -->
+    <g fill="none" stroke="#1E293B" stroke-width="1.2">
+      <polyline points="620,190 695,190 725,160 790,160"/>
+      <polyline points="645,245 715,245 745,215 805,215"/>
+      <polyline points="660,125 730,125 765,155"/>
+      <polyline points="1055,85 1110,85 1145,120 1185,120"/>
+      <polyline points="1050,295 1115,295 1145,265 1185,265"/>
+    </g>
+
+    <!-- Energy Connection Lines -->
+    <g fill="none" stroke="url(#energyBlueViolet)" stroke-opacity="0.45" stroke-width="1.25">
+      <line x1="730" y1="120" x2="845" y2="155"/>
+      <line x1="845" y1="155" x2="930" y2="190"/>
+      <line x1="1095" y1="110" x2="1010" y2="150"/>
+      <line x1="1010" y1="150" x2="930" y2="190"/>
+      <line x1="760" y1="275" x2="855" y2="235"/>
+      <line x1="855" y1="235" x2="930" y2="190"/>
+      <line x1="845" y1="155" x2="1010" y2="150"/>
+      <line x1="855" y1="235" x2="1025" y2="255"/>
+      <line x1="1025" y1="255" x2="930" y2="190"/>
+      <line x1="1010" y1="150" x2="1025" y2="255"/>
+      <line x1="845" y1="155" x2="855" y2="235"/>
+    </g>
+
+    <!-- Moving Light Pulses Along Connections -->
+    <circle r="2.6" fill="#22D3EE">
+      <animateMotion dur="3.4s" repeatCount="indefinite">
+        <mpath href="#pulsePath1"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.6" fill="#8B5CF6">
+      <animateMotion dur="4.1s" repeatCount="indefinite">
+        <mpath href="#pulsePath2"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.4" fill="#38BDF8">
+      <animateMotion dur="3.8s" repeatCount="indefinite">
+        <mpath href="#pulsePath3"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Slowly Rotating Orbital Paths -->
+    <g transform="translate(930, 190)">
+      <circle cx="0" cy="0" r="142" fill="none" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="0" cy="0" r="114" fill="none" stroke="#38BDF8" stroke-width="1.15" stroke-opacity="0.38" stroke-dasharray="8 10">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="40s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#8B5CF6" stroke-width="1.1" stroke-opacity="0.42" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="48" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="2 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Gentle Glowing Neural Core -->
+      <circle cx="0" cy="0" r="24" fill="#38BDF8" opacity="0.14">
+        <animate attributeName="r" values="18;28;18" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.22;0.06;0.22" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="12" fill="#111827" stroke="#22D3EE" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#F8FAFC">
+        <animate attributeName="opacity" values="1;0.6;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Pulsating Neural Nodes -->
+    <g>
+      <circle cx="730" cy="120" r="4" fill="#38BDF8">
+        <animate attributeName="r" values="3.5;5;3.5" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="845" cy="155" r="4.5" fill="#22D3EE">
+        <animate attributeName="r" values="4;5.5;4" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1010" cy="150" r="4.5" fill="#8B5CF6">
+        <animate attributeName="r" values="4;5.5;4" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1095" cy="110" r="4" fill="#38BDF8">
+        <animate attributeName="r" values="3.5;5;3.5" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="275" r="4" fill="#8B5CF6">
+        <animate attributeName="r" values="3.5;5;3.5" dur="3.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="855" cy="235" r="4.5" fill="#38BDF8">
+        <animate attributeName="r" values="4;5.5;4" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1025" cy="255" r="4" fill="#22D3EE">
+        <animate attributeName="r" values="3.5;5;3.5" dur="3.9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Slowly Drifting Ambient Data Particles -->
+    <g fill="#22D3EE" opacity="0.55">
+      <circle cx="705" cy="78" r="1.6">
+        <animate attributeName="cy" values="78;66;78" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1118" cy="198" r="1.8" fill="#8B5CF6">
+        <animate attributeName="cy" values="198;184;198" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0.75;0.25" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="885" cy="312" r="1.6" fill="#38BDF8">
+        <animate attributeName="cy" values="312;298;312" dur="5.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.65;0.2" dur="5.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Eyebrow Label -->
+    <g transform="translate(72, 62)">
+      <rect width="270" height="28" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="14" r="3.8" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18.5" fill="#94A3B8" font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">AI NEURAL CORE · PORTFOLIO</text>
+    </g>
+
+    <!-- Primary Visual Focus: Name -->
+    <text x="72" y="160" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="1.8">MUTHARASU S.</text>
+
+    <!-- Role Line -->
+    <text x="72" y="204" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="16" font-weight="700" letter-spacing="2.2">AI ENGINEER  /  FULL-STACK DEVELOPER</text>
+
+    <!-- Gradient Divider Bar -->
+    <rect x="72" y="226" width="136" height="3" rx="1.5" fill="url(#energyBlueViolet)"/>
+
+    <!-- Supporting Engineering Statements -->
+    <text x="72" y="266" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="600" letter-spacing="0.8">ENGINEERING INTELLIGENT SYSTEMS.</text>
+    <text x="72" y="294" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.6">BUILDING REAL-WORLD SOFTWARE.</text>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="17.5" ry="17.5" fill="none" stroke="#1E293B" stroke-width="1.25"/>
+  </g>
+</svg>
