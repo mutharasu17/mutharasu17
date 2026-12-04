@@ -1,61 +1,63 @@
 <!-- ======================================================================= -->
-<!--                       SECTION A — NEURAL OCEAN HERO                     -->
+<!--                              HERO SECTION                               -->
 <!-- ======================================================================= -->
 
 <div align="center">
 
 <img
-  src="assets/hero-neural-ocean.svg"
-  alt="MUTHARASU S — AI ENGINEER / FULL-STACK DEVELOPER"
+  src="assets/profile-hero.svg"
+  alt="MUTHARASU S. — AI ENGINEER x FULL-STACK DEVELOPER — Engineering Intelligent Experiences."
   width="100%"
 />
 
 <br/>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=Engineering+Intelligent+AI+Systems;Building+Multimodal+AI+Applications;Developing+Full-Stack+Products;Exploring+Computer+Vision+%26+Robotics;Turning+Ideas+Into+Real+Software"
-  alt="Engineering Intelligent AI Systems | Building Multimodal AI Applications | Developing Full-Stack Products | Exploring Computer Vision & Robotics | Turning Ideas Into Real Software"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3400&pause=1000&color=60A5FA&center=true&vCenter=true&width=720&lines=Engineering+Intelligent+Experiences.;Building+Multimodal+AI+Systems.;Developing+Modern+Software+Products.;Exploring+Computer+Vision+%26+Robotics.;Turning+Ideas+Into+Real+Software."
+  alt="Engineering Intelligent Experiences. | Building Multimodal AI Systems. | Developing Modern Software Products. | Exploring Computer Vision & Robotics. | Turning Ideas Into Real Software."
 />
 
 <br/><br/>
 
+<a href="#selected-work">
+  <img src="https://img.shields.io/badge/Projects-Selected%20Work-2997FF?style=for-the-badge&labelColor=0B0B0D" alt="Jump to Selected Work" />
+</a>
+&nbsp;
 <a href="https://github.com/mutharasu17?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-mutharasu17-10243A?style=for-the-badge&logo=github&logoColor=67E8F9&labelColor=07111F" alt="Explore GitHub Repositories" />
+  <img src="https://img.shields.io/badge/GitHub-Repositories-181C22?style=for-the-badge&logo=github&logoColor=F5F5F7&labelColor=0B0B0D" alt="Explore GitHub Repositories" />
 </a>
 &nbsp;
 <a href="mailto:mutharasu1720@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mutharasu1720%40gmail.com-00C2B2?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=07111F" alt="Contact via Email" />
+  <img src="https://img.shields.io/badge/Contact-Email-121418?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=0B0B0D" alt="Contact via Email" />
 </a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=mutharasu17&style=for-the-badge&color=0B1929&labelColor=07111F&label=Profile+Views" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=mutharasu17&style=for-the-badge&color=181C22&labelColor=0B0B0D&label=Views" alt="Profile Views" />
 
 </div>
 
 <br/>
 
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
+---
 
 <!-- ======================================================================= -->
-<!--                      SECTION B — ENGINEERING PROFILE                    -->
+<!--                              INTRODUCTION                               -->
 <!-- ======================================================================= -->
 
-## Engineering Profile
+## Overview
 
-I am an **AI Engineer** and **Full-Stack Developer** focused on building practical, end-to-end software systems that bridge intelligent models with real-world products.
+I am an **AI Engineer**, **Full-Stack Developer**, and **Software Engineer** focused on building intelligent, reliable, and thoughtfully engineered software products.
 
-My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents and RAG architectures**, **web and mobile applications**, **computer vision**, and **robotics and automation**. I approach engineering from architecture to deployment—combining clean interfaces, reliable backend APIs, and applied intelligence.
+My work centers on **multimodal AI**, **LLMs and intelligent agents**, **Retrieval-Augmented Generation (RAG)**, **full-stack and mobile application engineering**, **backend systems and APIs**, **computer vision**, and **robotics and automation**—bringing architecture, model integration, and user experience together into cohesive software.
 
 ---
 
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
-
 <!-- ======================================================================= -->
-<!--                      SECTION C — TECHNICAL EXPERTISE                    -->
+<!--                           TECHNOLOGY SHOWCASE                           -->
 <!-- ======================================================================= -->
 
-## Technical Expertise
+## Technical Capabilities
 
-### Programming Languages
+### Programming
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,java,swift,postgres&theme=dark" alt="Python, JavaScript, TypeScript, Java, Swift, SQL" />
 </p>
@@ -76,8 +78,8 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 
 `Node.js` · `Express.js` · `FastAPI` · `Django` · `REST APIs` · `WebSockets` · `Socket.IO`
 
-### AI and Machine Learning
-`Generative AI` · `LLMs` · `Multimodal AI` · `Gemini` · `Ollama` · `LangChain` · `RAG` · `AI Agents` · `Prompt Engineering` · `Tool Calling`
+### AI
+`Generative AI` · `LLMs` · `Multimodal AI` · `Gemini` · `Ollama` · `LangChain` · `RAG` · `AI Agents` · `Tool Calling`
 
 ### Computer Vision and Robotics
 <p>
@@ -93,75 +95,71 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 
 `PostgreSQL` · `MongoDB` · `SQLite` · `ChromaDB` · `Prisma` · `Docker` · `Git` · `GitHub Actions` · `Linux` · `Vercel`
 
-<br/>
-
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
+---
 
 <!-- ======================================================================= -->
-<!--                        SECTION D — SELECTED WORK                        -->
+<!--                              SELECTED WORK                              -->
 <!-- ======================================================================= -->
 
 ## Selected Work
 
-### `01` · MIRA — *Multimodal Interactive Reasoning Agent*
-> **A personal AI assistant focused on intelligent reasoning, contextual interaction, and multimodal assistant workflows.**
->
-> Designed around a hybrid native-and-backend architecture combining local persistence, cloud/local LLM orchestration, and responsive assistant capabilities.
->
-> **Stack:** `Swift` · `SwiftUI` · `Python` · `SQLite` · `Gemini` · `Ollama`
->
-> **Repository:** <!-- TODO: Confirm or add MIRA repository URL --> *Pending repository mapping (confirm if private or linked to a specific repo)*
+### `01` · MIRA
+#### Multimodal Interactive Reasoning Agent
 
----
+> A personal macOS AI assistant focused on multimodal interaction, contextual reasoning, persistent memory, and intelligent assistant workflows.
 
-### `02` · SMARTCLASS AI — *Curriculum-Grounded AI Tutoring System*
-> **An AI-supported educational platform designed around curriculum-grounded learning, teacher supervision, and guided learning.**
->
-> Built to pair structured curriculum retrieval (`pgvector`) with teacher-guided workflows and an accessible web interface.
->
-> **Stack:** `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Next.js` · `TypeScript`
->
-> **Repository:** [github.com/mutharasu17/smartclass-ai](https://github.com/mutharasu17/smartclass-ai)
-
----
-
-### `03` · VISIONNAV-BOT — *Autonomous Robotics and Navigation*
-> **A robotics system integrating computer vision, LiDAR, SLAM, ROS 2 navigation, and telemetry.**
->
-> Combines containerized ROS 2 Jazzy perception nodes with YOLOv8 object detection, OpenCV camera processing, Navigation2 path planning, and FastAPI telemetry.
->
-> **Stack:** `ROS 2 Jazzy` · `YOLOv8` · `OpenCV` · `LiDAR` · `Navigation2` · `FastAPI`
->
-> **Repository:** [github.com/mutharasu17/VisionNav-Bot](https://github.com/mutharasu17/VisionNav-Bot)
-
----
-
-### `04` · FLOX-Y — *Real-Time Mobile Application*
-> **A mobile application with modern cross-platform development and real-time backend functionality.**
->
-> Engineered with React Native and Expo on the client, backed by Node.js, Socket.IO real-time messaging, and Prisma data modeling.
->
-> **Stack:** `React Native` · `Expo` · `TypeScript` · `Node.js` · `Socket.IO` · `Prisma`
->
-> **Repository:** [github.com/mutharasu17/Flox-Y](https://github.com/mutharasu17/Flox-Y)
-
----
-
-### `05` · SMART SESSION — *Vision-Based Session Monitoring*
-> **A computer vision application involving facial tracking, obstruction monitoring, and session APIs.**
->
-> Uses MediaPipe and OpenCV for real-time facial attention and obstruction detection connected to FastAPI session endpoints.
->
-> **Stack:** `Python` · `FastAPI` · `MediaPipe` · `OpenCV`
->
-> **Repository:** [github.com/mutharasu17/Smart-Session_System](https://github.com/mutharasu17/Smart-Session_System)
+- **Architecture:** Hybrid native macOS interface (`Swift` / `SwiftUI`) paired with a `Python` orchestration layer, local `SQLite` memory persistence, and dual cloud/local model routing via `Gemini` and `Ollama`.
+- **Stack:** `Swift` · `SwiftUI` · `Python` · `SQLite` · `Gemini` · `Ollama`
+- **Repository:** *Pending confirmation — no public `MIRA` repository found (confirm whether `Fri_day` or a private repository maps to MIRA).*
 
 <br/>
 
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
+### `02` · SmartClass AI
+#### Curriculum-Grounded Educational Platform
+
+> An AI-supported educational platform focused on curriculum-grounded learning, teacher supervision, guided student assistance, and educational workflows.
+
+- **Architecture:** `FastAPI` backend with `PostgreSQL` + `pgvector` for curriculum-grounded retrieval, paired with a `Next.js` and `TypeScript` web interface built around teacher-supervised learning.
+- **Stack:** `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Next.js` · `TypeScript`
+- **Status:** Repository initialized (codebase push pending).
+- **Repository:** [github.com/mutharasu17/smartclass-ai](https://github.com/mutharasu17/smartclass-ai)
+
+<br/>
+
+### `03` · VisionNav-Bot
+#### Autonomous Robotics & Navigation
+
+> An autonomous robotics and navigation project integrating computer vision, LiDAR, SLAM, ROS 2, and autonomous navigation.
+
+- **Architecture:** Containerized `ROS 2 Jazzy` perception and navigation stack simulated in `Gazebo Harmonic`, combining `YOLOv8` + `OpenCV` camera processing with `LiDAR` SLAM, `Navigation2` path planning, and `FastAPI` telemetry.
+- **Stack:** `ROS 2 Jazzy` · `YOLOv8` · `OpenCV` · `LiDAR` · `Navigation2` · `Gazebo Harmonic` · `FastAPI`
+- **Repository:** [github.com/mutharasu17/VisionNav-Bot](https://github.com/mutharasu17/VisionNav-Bot)
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>04</code> · Flox-Y</h4>
+      <p><strong>Cross-Platform Real-Time Mobile Application</strong></p>
+      <p>A cross-platform mobile application with real-time functionality and a modern backend, combining <code>React Native</code> and <code>Expo</code> with <code>Node.js</code>, <code>Socket.IO</code>, and <code>Prisma</code>.</p>
+      <p><code>React Native</code> · <code>Expo</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>Socket.IO</code> · <code>Prisma</code></p>
+      <p><a href="https://github.com/mutharasu17/Flox-Y">github.com/mutharasu17/Flox-Y</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>05</code> · Smart Session</h4>
+      <p><strong>Vision-Based Session Monitoring</strong></p>
+      <p>A computer vision-based session monitoring application with face tracking, attention monitoring, and real-time processing over <code>WebSockets</code> and <code>FastAPI</code>.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>MediaPipe</code> · <code>OpenCV</code> · <code>WebSockets</code></p>
+      <p><a href="https://github.com/mutharasu17/Smart-Session_System">github.com/mutharasu17/Smart-Session_System</a></p>
+    </td>
+  </tr>
+</table>
+
+---
 
 <!-- ======================================================================= -->
-<!--                    SECTION E — ENGINEERING ACTIVITY                     -->
+<!--                            GITHUB ANALYTICS                             -->
 <!-- ======================================================================= -->
 
 ## Engineering Activity
@@ -171,15 +169,15 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=07111F&title_color=67E8F9&icon_color=00C2B2&text_color=F8FAFC"
+    srcset="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=F5F5F7&icon_color=2997FF&text_color=A1A1AA"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0B1929&icon_color=00C2B2&text_color=07111F"
+    srcset="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=F5F5F7&title_color=0B0B0D&icon_color=2997FF&text_color=3F3F46"
   />
   <img
-    src="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=07111F&title_color=67E8F9&icon_color=00C2B2&text_color=F8FAFC"
-    alt="Mutharasu S GitHub Statistics"
+    src="https://github-readme-stats-fast.vercel.app/api?username=mutharasu17&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=F5F5F7&icon_color=2997FF&text_color=A1A1AA"
+    alt="Mutharasu S. GitHub Statistics"
     height="175"
   />
 </picture>
@@ -187,15 +185,15 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=07111F&title_color=67E8F9&text_color=F8FAFC"
+    srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=F5F5F7&text_color=A1A1AA"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0B1929&text_color=07111F"
+    srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=F5F5F7&title_color=0B0B0D&text_color=3F3F46"
   />
   <img
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=07111F&title_color=67E8F9&text_color=F8FAFC"
-    alt="Mutharasu S Top Programming Languages"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mutharasu17&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=F5F5F7&text_color=A1A1AA"
+    alt="Mutharasu S. Top Programming Languages"
     height="175"
   />
 </picture>
@@ -205,15 +203,15 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=07111F&border=142B42&stroke=142B42&ring=00C2B2&fire=67E8F9&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=67E8F9&sideLabels=A7B7C9&dates=A7B7C9"
+    srcset="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=0B0B0D&border=30343B&stroke=30343B&ring=2997FF&fire=67E8F9&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=60A5FA&sideLabels=A1A1AA&dates=A1A1AA"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=F8FAFC&border=CBD5E1&stroke=CBD5E1&ring=00C2B2&fire=0B1929&currStreakNum=07111F&sideNums=07111F&currStreakLabel=00C2B2&sideLabels=475569&dates=475569"
+    srcset="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=F5F5F7&border=D4D4D8&stroke=D4D4D8&ring=2997FF&fire=0B0B0D&currStreakNum=0B0B0D&sideNums=0B0B0D&currStreakLabel=2997FF&sideLabels=52525B&dates=52525B"
   />
   <img
-    src="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=07111F&border=142B42&stroke=142B42&ring=00C2B2&fire=67E8F9&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=67E8F9&sideLabels=A7B7C9&dates=A7B7C9"
-    alt="Mutharasu S GitHub Contribution Streak"
+    src="https://streak-stats.demolab.com?user=mutharasu17&hide_border=true&background=0B0B0D&border=30343B&stroke=30343B&ring=2997FF&fire=67E8F9&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=60A5FA&sideLabels=A1A1AA&dates=A1A1AA"
+    alt="Mutharasu S. GitHub Contribution Streak"
     width="480"
   />
 </picture>
@@ -238,28 +236,24 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 
 </div>
 
-<br/>
-
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
+---
 
 <!-- ======================================================================= -->
-<!--                       SECTION F — CURRENT FOCUS                         -->
+<!--                       CURRENT ENGINEERING DIRECTION                     -->
 <!-- ======================================================================= -->
 
-## Current Focus
+## Current Engineering Direction
 
-- **Multimodal AI & Intelligent Agents** — Designing reasoning workflows, tool-calling pipelines, and hybrid cloud/local LLM systems.
-- **Full-Stack Application Engineering** — Architecting responsive Next.js web platforms and real-time React Native mobile applications.
-- **AI-Supported Education Systems** — Building curriculum-grounded, teacher-supervised learning experiences with RAG and vector search.
-- **Computer Vision & Robotics** — Advancing real-time perception, SLAM, and autonomous navigation with ROS 2, YOLOv8, and MediaPipe.
-- **Practical Software Products** — Turning research prototypes into clean, reliable, end-to-end software.
+- **Multimodal AI Systems** — Combining vision, voice, and structured context into responsive assistant experiences.
+- **LLM-Powered Intelligent Agents** — Designing tool-calling, persistent memory, and retrieval workflows for practical tasks.
+- **Full-Stack Applications** — Building clean web and cross-platform mobile products backed by reliable APIs.
+- **Computer Vision & Robotics** — Integrating real-time perception, SLAM, and autonomous navigation pipelines.
+- **Practical Software Engineering** — Turning experimental prototypes into maintainable, real-world software.
 
-<br/>
-
-<img src="assets/divider-neural-ocean.svg" alt="Section divider" width="100%" />
+---
 
 <!-- ======================================================================= -->
-<!--                  SECTION G & H — CONTACT & CUSTOM FOOTER                -->
+<!--                             CONTACT & FOOTER                            -->
 <!-- ======================================================================= -->
 
 ## Contact
@@ -267,18 +261,18 @@ My work spans **multimodal AI systems**, **LLM-powered workflows**, **AI agents 
 <div align="center">
 
 <a href="https://github.com/mutharasu17">
-  <img src="https://img.shields.io/badge/GitHub-mutharasu17-07111F?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub Profile" />
+  <img src="https://img.shields.io/badge/GitHub-mutharasu17-121418?style=for-the-badge&logo=github&logoColor=F5F5F7&labelColor=0B0B0D" alt="GitHub Profile" />
 </a>
 &nbsp;
 <a href="mailto:mutharasu1720@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mutharasu1720%40gmail.com-0B1929?style=for-the-badge&logo=gmail&logoColor=00C2B2" alt="Email Mutharasu S" />
+  <img src="https://img.shields.io/badge/Email-mutharasu1720%40gmail.com-181C22?style=for-the-badge&logo=gmail&logoColor=2997FF&labelColor=0B0B0D" alt="Email Mutharasu S." />
 </a>
 
 <br/><br/>
 
 <img
-  src="assets/footer-neural-ocean.svg"
-  alt="Neural Ocean Footer — Mutharasu S"
+  src="assets/profile-footer.svg"
+  alt="MUTHARASU S. — Engineering Intelligent Experiences."
   width="100%"
 />
 
