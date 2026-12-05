@@ -19,8 +19,8 @@
 
 <br/><br/>
 
-<a href="#selected-engineering-projects">
-  <img src="https://img.shields.io/badge/Projects-Selected%20Work-38BDF8?style=for-the-badge&labelColor=070B16" alt="Selected Engineering Projects" />
+<a href="#-featured-projects">
+  <img src="https://img.shields.io/badge/Projects-Featured%20Projects-38BDF8?style=for-the-badge&labelColor=070B16" alt="Featured Projects" />
 </a>
 &nbsp;
 <a href="https://github.com/mutharasu17?tab=repositories">
@@ -102,54 +102,67 @@ My work spans **multimodal AI**, **LLM-powered agents**, **retrieval-augmented g
 <img src="assets/neural-divider.svg" alt="Section divider" width="100%" />
 
 <!-- ======================================================================= -->
-<!--                      SELECTED ENGINEERING PROJECTS                      -->
+<!--                            FEATURED PROJECTS                            -->
 <!-- ======================================================================= -->
 
-## Selected Engineering Projects
+## 🚀 Featured Projects
 
-### `01` · MIRA — *Multimodal Interactive Reasoning Agent*
-> A personal macOS AI assistant focused on multimodal interaction, contextual reasoning, persistent memory, and intelligent assistant workflows.
+### 01. MIRA — Multimodal Interactive Reasoning Agent
+**AI Engineering · macOS · Multimodal AI**
 
-- **Architecture:** `Swift`, `SwiftUI`, `Python` orchestration, `SQLite`, `Gemini`, and `Ollama`
-- **Repository:** *Repository mapping awaiting confirmation (no public MIRA repository verified yet).*
+A native macOS AI assistant built with SwiftUI and Python, integrating voice interaction, persistent memory, system automation, and hybrid cloud/local LLM workflows.
 
----
+**Tech Stack:** Swift · SwiftUI · Python · Gemini · Ollama · SQLite
 
-### `02` · SmartClass AI — *Curriculum-Grounded Educational AI Platform*
-> An AI-supported educational platform focused on curriculum-grounded learning, teacher supervision, guided student assistance, and educational workflows.
-
-- **Architecture:** `FastAPI`, `Python`, `PostgreSQL`, `pgvector`, `Next.js`, and `TypeScript`
-- **Status:** Repository initialized on GitHub; codebase publication in progress.
-- **Repository:** [github.com/mutharasu17/smartclass-ai](https://github.com/mutharasu17/smartclass-ai)
+🔗 **Repository:** [View MIRA](https://github.com/mutharasu17/MIRA)
 
 ---
 
-### `03` · VisionNav-Bot — *Autonomous Robotics and Navigation*
-> A robotics system integrating computer vision, LiDAR, SLAM, ROS 2, and autonomous navigation.
+### 02. VisionNav-Bot — Robotics Perception & Telemetry
+**Robotics · Computer Vision · Autonomous Navigation**
 
-- **Architecture:** `ROS 2 Jazzy`, `YOLOv8`, `OpenCV`, `LiDAR`, `Navigation2`, `Gazebo Harmonic`, and `FastAPI`
-- **Repository:** [github.com/mutharasu17/VisionNav-Bot](https://github.com/mutharasu17/VisionNav-Bot)
+A robotics navigation prototype integrating YOLOv8 object detection, computer vision, and LiDAR with ROS 2. Includes a FastAPI and WebSocket telemetry bridge for simulation monitoring.
+
+**Tech Stack:** Python · ROS 2 · YOLOv8 · OpenCV · LiDAR · SLAM · FastAPI · WebSockets
+
+🔗 **Repository:** [View VisionNav-Bot](https://github.com/mutharasu17/VisionNav-Bot)
 
 ---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><code>04</code> · Flox-Y</h4>
-      <p><strong>Cross-Platform Real-Time Mobile Application</strong></p>
-      <p>A cross-platform application built with modern mobile technologies and real-time backend functionality.</p>
-      <p><strong>Architecture:</strong> <code>React Native</code>, <code>Expo</code>, <code>TypeScript</code>, <code>Node.js</code>, <code>Socket.IO</code>, and <code>Prisma</code></p>
-      <p><a href="https://github.com/mutharasu17/Flox-Y">github.com/mutharasu17/Flox-Y</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>05</code> · Smart Session</h4>
-      <p><strong>Vision-Based Session Monitoring</strong></p>
-      <p>A computer vision application involving face tracking, attention monitoring, and real-time processing.</p>
-      <p><strong>Architecture:</strong> <code>Python</code>, <code>FastAPI</code>, <code>MediaPipe</code>, <code>OpenCV</code>, and <code>WebSockets</code></p>
-      <p><a href="https://github.com/mutharasu17/Smart-Session_System">github.com/mutharasu17/Smart-Session_System</a></p>
-    </td>
-  </tr>
-</table>
+### 03. Flox-Y — Real-Time Mobile Application
+**Full-Stack Development · Mobile Applications**
+
+A cross-platform mobile application built with React Native and Expo, featuring real-time messaging and user presence, with backend API, authentication, and database integrations.
+
+**Tech Stack:** React Native · Expo · TypeScript · Node.js · Socket.IO · Prisma · Firebase
+
+🔗 **Repository:** [View Flox-Y](https://github.com/mutharasu17/Flox-Y)
+
+---
+
+### 04. Smart Session — Vision-Based Session Monitoring
+**Computer Vision · Backend Development**
+
+A computer vision monitoring prototype using MediaPipe and OpenCV for facial tracking and obstruction monitoring, exposed through session-oriented REST APIs.
+
+**Tech Stack:** Python · FastAPI · MediaPipe · OpenCV · REST APIs
+
+🔗 **Repository:** [View Smart Session](https://github.com/mutharasu17/Smart-Session_System)
+
+---
+
+## 🛠️ Currently In Development
+
+### SmartClass AI — Curriculum-Grounded AI Tutoring System
+**Generative AI · RAG · Full-Stack Development · EdTech**
+
+Developing a curriculum-grounded AI tutoring platform using Retrieval-Augmented Generation and vector search, with multilingual learning workflows in Tamil, Tanglish, and English.
+
+**Planned / Project Stack:** Python · FastAPI · PostgreSQL · pgvector · Next.js · TypeScript
+
+**Status:** Repository initialized; development and publication in progress.
+
+🔗 **Repository:** [View SmartClass AI](https://github.com/mutharasu17/smartclass-ai)
 
 <br/>
 
